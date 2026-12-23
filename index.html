@@ -201,11 +201,6 @@ h1:hover{animation:glitch .35s steps(2) 2}
       <span><strong>X</strong><small>x.com/rivesandev</small></span>
       <span class="arr">→</span>
     </a>
-    <a class="lk rv" href="https://www.reddit.com/user/atlasworking" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.14a2.2 2.2 0 0 0-3.72-1.58 10.8 10.8 0 0 0-5.84-1.84l1-4.67 3.25.69a1.56 1.56 0 1 0 .16-.76l-3.63-.77a.38.38 0 0 0-.45.29l-1.11 5.21a10.8 10.8 0 0 0-5.9 1.84A2.2 2.2 0 1 0 3.33 14a4.3 4.3 0 0 0-.05.66c0 3.37 3.92 6.1 8.76 6.1s8.76-2.73 8.76-6.1a4.3 4.3 0 0 0-.05-.66A2.2 2.2 0 0 0 22 12.14zM7 13.7a1.56 1.56 0 1 1 1.56 1.56A1.56 1.56 0 0 1 7 13.7zm8.73 4.13a5.8 5.8 0 0 1-3.7 1.15 5.8 5.8 0 0 1-3.7-1.15.38.38 0 0 1 .53-.53 5.1 5.1 0 0 0 3.17.94 5.1 5.1 0 0 0 3.17-.94.38.38 0 0 1 .53.53zm-.28-2.57a1.56 1.56 0 1 1 1.56-1.56 1.56 1.56 0 0 1-1.56 1.56z"/></svg>
-      <span><strong>Reddit</strong><small>u/atlasworking</small></span>
-      <span class="arr">→</span>
-    </a>
   </nav>
 
   <div class="rv label" data-fr="02 / bosser ensemble">02 / work with me</div>
@@ -281,7 +276,7 @@ h1:hover{animation:glitch .35s steps(2) 2}
   if(reduce){lines.forEach(function(l){var d=document.createElement('div');d.className=l[0];d.textContent=l[1];el.appendChild(d)});document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.getElementById('boot').classList.add('gone');return;}
   // boot screen
   var boot=document.getElementById('boot'),bl=document.getElementById('bootlog'),bb=document.getElementById('bootbar');
-  var bootLines=['[ ok ] mounting /dev/rivesan','[ ok ] loading identity.samurai','[ ok ] rendering cherry.ascii','[ ok ] linking github · x · reddit',window.LANG==='fr'?'<b>&gt; bienvenue.</b>':'<b>&gt; welcome.</b>'];
+  var bootLines=['[ ok ] mounting /dev/rivesan','[ ok ] loading identity.samurai','[ ok ] rendering cherry.ascii','[ ok ] linking github · x',window.LANG==='fr'?'<b>&gt; bienvenue.</b>':'<b>&gt; welcome.</b>'];
   function startPage(){boot.classList.add('gone');splitName();observe();typeStart()}
   if(reduce){boot.classList.add('gone')}else{
     var k=0;(function bl1(){if(k<bootLines.length){var d=document.createElement('div');d.innerHTML=bootLines[k];bl.appendChild(d);k++;bb.style.width=(k/bootLines.length*100)+'%';setTimeout(bl1,170)}else setTimeout(startPage,300)})();
